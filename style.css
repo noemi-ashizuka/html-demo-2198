@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Sen:wght@400..800&family=Short+Stack&display=swap');
+
+body {
+  font-family: "Sen", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  color: #00313D;
+  text-align: center;
+  background-color: #c1eaeb;
+  background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23264e4f' fill-opacity='0.4' fill-rule='evenodd'%3E%3Ccircle cx='3' cy='3' r='3'/%3E%3Ccircle cx='13' cy='13' r='3'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+h1, h2, h3 {
+  font-family: "Short Stack", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: #00BEC5;
+}
+
+h1 {
+  color: #88BC23;
+  font-size: 40px;
+}
+
+a {
+  text-decoration: none;
+}
+
+.main-container {
+  width: 600px;
+  margin: 0 auto;
+}
+
+.card-white {
+  background-color: white;
+  padding: 30px;
+  margin-top: 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .1);
+}
+
+.img-circle {
+  border-radius: 50%;
+  
+}
+
+.img-size-md {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.list-inline {
+  padding: 0;
+}
+
+.list-inline li {
+  display: inline-block;
+  margin: 24px;
+}
+
+.list-icon {
+  font-size: 36px;
+  color: #00313D;
+}
+
+.list-icon:hover {
+  color: #00BEC5;
+  transition: 2s;
+}
+
+.btn-blue {
+  background-color: #045F70;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  margin-top: 24px;
+  display: inline-block;
+}
+
+.btn-blue:hover {
+  background-color: #00BEC5;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+      transform: scale(0.95);
+      box-shadow: 0 0 8px 6px #045F70;
+  }
+
+  70% {
+      transform: scale(1);
+      box-shadow: 0 0 10px 8px #2DD4D5;
+  }
+
+  100% {
+      transform: scale(0.95);
+      box-shadow: 0 0 8px 6px #045F70;
+  }
+}
+
+@media (max-width: 960px) {
+  /* For a screen < 960px, this CSS will be read */
+  .main-container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* For a screen < 720px, this CSS will be read */
+  .main-container {
+    width: 500px;
+  }
+  /* .body {
+    font-size: 24px;
+  } */
+}
+
+@media (max-width: 540px) {
+  /* For a screen < 540px, this CSS will be read */
+  .main-container {
+    width: 300px;
+  }
+}

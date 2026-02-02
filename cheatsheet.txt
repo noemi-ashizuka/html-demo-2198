@@ -1,0 +1,102 @@
+<h1>Welcome to the Snowy World of Tina & Milo ❄️⛷️</h1>
+
+<p>Hello and benvenuti! Meet <strong>Tina</strong> and <strong>Milo</strong>, the official mascots of the Winter Olympics in Cortina. Tina is a stylish snowdrop who loves the mountains, and Milo is an energetic stoat who absolutely cannot stand still. Together, they represent winter sports, friendship, and an impressive amount of enthusiasm for cold weather.</p>
+
+<a href="https://milanocortina2026.olympics.com/en/mascots" target="_blank">Meet the Mascots of Milano Cortina 2026</a>
+
+<h2>Small Creatures, Big Olympic Energy</h2>
+<p>Tina may look calm and elegant, but don’t be fooled — she’s always ready for action on the slopes. Milo, on the other hand, runs, jumps, slides, and occasionally crashes into snowbanks for fun. If there’s a competition happening, they’re already there, cheering way too loudly.</p>
+
+<h2>The Spirit of the Winter Olympics</h2>
+<p>Tina and Milo stand for more than medals. They celebrate teamwork, respect, and the joy of trying your best — even if you fall (especially if you fall). Whether it’s skiing, skating, or just surviving icy mornings, they remind us that winter is better when shared.</p>
+
+<h2>Interests:</h2>
+<p>When they’re not supporting athletes, Tina enjoys peaceful walks in snowy forests and posing dramatically with mountain views. Milo loves snowball fights, sledding at unsafe speeds, and asking “what if I try this?” right before doing something reckless.</p>
+
+<h2>What People Are Saying:</h2>
+<p>"Finally, mascots that understand my love-hate relationship with winter." – <strong>Raphael Barbosa</strong></p>
+<p>"Milo has the same energy as my coffee at 8 a.m." – <strong>Katherine Rush</strong></p>
+<p>"Tina is pure alpine elegance. Milo is chaos. Perfect balance." – <strong>Steven Sawadisavi</strong></p>
+
+
+
+Fontawesome icons
+
+<li><a href="#"><i class="fa-solid fa-person-skiing"></i></i></a></li>
+<li><a href="#"><i class="fa-solid fa-medal"></i></a></li>
+<li><a href="#"><i class="fa-solid fa-snowflake"></i></li>
+
+Colors: 
+light-blue #2DD4D5;
+blue #045F70;
+text #222222;
+bg-color #d8dfe0
+text-shadow for titles if needed #b6b6b6
+
+
+Fonts:
+titles: Short Stack text: Sen
+@import url('https://fonts.googleapis.com/css2?family=Sen:wght@400..800&family=Short+Stack&display=swap');
+
+
+bg: heropatterns polka dots
+
+body {
+  font-family: "Sen", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  color: #222222;
+  text-align: center;
+  background-color: #cafffd;
+  background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23287da3' fill-opacity='0.24' fill-rule='evenodd'%3E%3Ccircle cx='3' cy='3' r='3'/%3E%3Ccircle cx='13' cy='13' r='3'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+h1, h2, h3 {
+  font-family: "Short Stack", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: #2DD4D5;
+}
+
+a {
+  text-decoration: none;
+}
+
+h1 {
+  color: #045F70;
+}
+
+
+Button animation
+
+.btn-blue {
+  background-color: #045F70;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  margin-top: 24px;
+  display: inline-block;
+}
+
+.btn-blue:hover {
+  background-color: #2DD4D5;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+      transform: scale(0.95);
+      box-shadow: 0 0 8px 6px #045F70;
+  }
+
+  70% {
+      transform: scale(1);
+      box-shadow: 0 0 10px 8px #2DD4D5;
+  }
+
+  100% {
+      transform: scale(0.95);
+      box-shadow: 0 0 8px 6px #045F70;
+  }
+}
